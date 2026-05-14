@@ -1,0 +1,27 @@
+# Build artifacts
+build/
+*.obj
+*.lib
+*.exp
+*.exe
+*.pdb
+*.ilk
+
+# IDE files
+.vs/
+*.suo
+*.user
+*.sln.docstates
+
+# Backup files
+*.bak
+*.orig_test
+
+# Thrift generated server skeleton (not needed for the UI project)
+DucoCobotAPI_cpp/src/thrift/gen-cpp/RPCRobot_server.skeleton.cpp
+
+# CMake generated
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
